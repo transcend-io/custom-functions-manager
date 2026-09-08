@@ -1,6 +1,6 @@
 # Transcend Custom Functions Sync Action
 
-A composite GitHub Action that keeps your [Transcend custom functions](https://app.transcend.io/infrastructure/custom-functions) in sync with source code in your own repository. On every push, it creates any missing custom functions and pushes a new code revision to any function whose code or execution context changed — unchanged functions are skipped. Functions with test payloads are test-run on your Sombra gateway before being pushed — DSR functions can cover both their entry points — and failures fail the workflow with the function's logs.
+A composite GitHub Action that keeps your [Transcend custom functions](https://app.transcend.io/infrastructure/functions) in sync with source code in your own repository. On every push, it creates any missing custom functions and pushes a new code revision to any function whose code or execution context changed — unchanged functions are skipped. Functions with test payloads are test-run on your Sombra gateway before being pushed — DSR functions can cover both their entry points — and failures fail the workflow with the function's logs.
 
 It wraps the [`transcend custom-functions push`](https://github.com/transcend-io/tools/tree/main/packages/cli#transcend-custom-functions-push) command from `@transcend-io/cli`.
 
